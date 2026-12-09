@@ -120,24 +120,39 @@
     .text-link{display:inline-flex;align-items:center;gap:8px;color:var(--color-primary);font-weight:600;border-bottom:1px solid rgba(117,31,14,.3)}
 
     /* Header */
-    .site-header{position:sticky;z-index:100;top:0;height:var(--header);background:rgba(255,255,255,.97);border-bottom:1px solid transparent;transition:box-shadow .25s,border-color .25s}
-    .site-header.scrolled{border-color:var(--color-border);box-shadow:0 8px 22px rgba(36,24,16,.06)}
-    .nav-wrap{height:100%;display:flex;align-items:center;gap:var(--space-8)}
+    .site-header{position:sticky;z-index:100;top:0;height:var(--header);background:rgba(255,255,255,.72);backdrop-filter:blur(16px) saturate(150%);-webkit-backdrop-filter:blur(16px) saturate(150%);border-bottom:1px solid rgba(227,220,210,.55);transition:background .25s,box-shadow .25s,border-color .25s}
+    .site-header.scrolled{background:rgba(255,255,255,.8);border-color:rgba(227,220,210,.85);box-shadow:0 10px 28px rgba(36,24,16,.07)}
+    .nav-wrap{height:100%;display:flex;align-items:center;gap:var(--space-6)}
     .brand{display:flex;align-items:center;min-height:44px;width:fit-content;flex:0 0 auto}
     .brand-mark{display:grid;place-items:center;width:46px;height:46px;border:2px solid var(--color-primary);color:var(--color-primary);font:700 1rem var(--font-family);letter-spacing:-.06em}
     .brand-copy strong{display:block;color:var(--color-primary);font:700 clamp(1.125rem,1.6vw,1.3125rem)/1.1 var(--font-family);letter-spacing:.05em}
     .brand-copy small{display:block;margin-top:var(--space-1);color:var(--color-muted);font-size:.6875rem;line-height:1;letter-spacing:.11em;text-transform:uppercase}
-    .desktop-nav{display:flex;align-items:center;justify-content:center;gap:clamp(16px,2vw,28px);margin-left:auto}
-    .desktop-nav>a,.dropdown-toggle{min-height:44px;display:flex;align-items:center;border:0;background:none;color:var(--color-heading);font-size:.88rem;font-weight:500;cursor:pointer}
-    .desktop-nav>a:hover,.desktop-nav>a.active,.dropdown-toggle:hover{color:var(--color-primary)}
+    .desktop-nav{
+      display:flex;align-items:center;justify-content:center;gap:2px;margin-inline:auto;padding:4px;
+      border:1px solid rgba(255,255,255,.72);border-radius:999px;
+      background:rgba(235,227,216,.58);
+      backdrop-filter:blur(20px) saturate(160%);-webkit-backdrop-filter:blur(20px) saturate(160%);
+      box-shadow:0 6px 20px rgba(36,24,16,.08),inset 0 1px 0 rgba(255,255,255,.85),inset 0 0 0 1px rgba(117,31,14,.05);
+    }
+    .desktop-nav>a,.dropdown-toggle{
+      min-height:38px;display:flex;align-items:center;padding:0 clamp(10px,1.1vw,17px);
+      border:0;border-radius:999px;background:transparent;
+      color:rgba(80,73,67,.9);font-size:.86rem;font-weight:500;white-space:nowrap;cursor:pointer;
+      transition:background .22s,color .22s,box-shadow .22s;
+    }
+    .desktop-nav>a:hover,.dropdown-toggle:hover{background:rgba(255,255,255,.5);color:var(--color-heading)}
+    .desktop-nav>a.active,.dropdown-toggle.active,.nav-dropdown.open .dropdown-toggle{
+      background:var(--color-white);color:var(--color-heading);font-weight:600;
+      box-shadow:0 2px 10px rgba(36,24,16,.1),0 1px 2px rgba(36,24,16,.06);
+    }
     .nav-dropdown{position:relative}
     .dropdown-toggle{gap:7px}.chevron{width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
     .nav-dropdown.open .chevron{transform:rotate(225deg) translate(-2px,-2px)}
-    .dropdown-menu{position:absolute;top:calc(100% + var(--space-3));left:50%;width:320px;padding:var(--space-3);background:#fff;border:1px solid var(--color-border);box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translate(-50%,-8px);transition:.22s}
+    .dropdown-menu{position:absolute;top:calc(100% + var(--space-3));left:50%;width:320px;padding:var(--space-3);background:rgba(255,255,255,.92);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(227,220,210,.9);box-shadow:0 18px 40px rgba(36,24,16,.12);opacity:0;visibility:hidden;transform:translate(-50%,-8px);transition:.22s}
     .nav-dropdown.open .dropdown-menu{opacity:1;visibility:visible;transform:translate(-50%,0)}
     .dropdown-menu a{display:block;padding:var(--space-3);border-radius:var(--radius)}.dropdown-menu a:hover{background:var(--color-background-alt);color:var(--color-primary)}
     .dropdown-menu span{display:block;font-weight:600;font-size:.9rem}.dropdown-menu small{display:block;color:var(--color-muted);font-size:.74rem}
-    .header-cta{min-height:44px;margin-left:4px;padding:var(--space-2) var(--space-4);font-size:.875rem;white-space:nowrap}
+    .header-cta{min-height:44px;margin-left:0;padding:var(--space-2) var(--space-4);font-size:.875rem;white-space:nowrap}
     .menu-toggle{display:none;margin-left:auto;width:46px;height:46px;border:1px solid var(--color-border);background:#fff;border-radius:var(--radius);cursor:pointer}
     .menu-toggle span,.menu-toggle::before,.menu-toggle::after{content:"";display:block;width:21px;height:2px;margin:5px auto;background:var(--color-heading);transition:.22s}
     .menu-toggle[aria-expanded="true"] span{opacity:0}.menu-toggle[aria-expanded="true"]::before{transform:translateY(7px) rotate(45deg)}.menu-toggle[aria-expanded="true"]::after{transform:translateY(-7px) rotate(-45deg)}
@@ -711,8 +726,8 @@
       .about-image{height:clamp(300px,34vw,448px)}
     }
     @media (max-width:1180px){
-      .desktop-nav{gap:var(--space-4)}
-      .desktop-nav>a,.dropdown-toggle{font-size:.81rem}
+      .desktop-nav{margin-left:auto;margin-right:0}
+      .desktop-nav>a,.dropdown-toggle{padding:0 11px;font-size:.81rem}
       .header-cta{display:none}
     }
     @media (max-width:960px){
@@ -728,7 +743,8 @@
         position:fixed;z-index:99;top:var(--header);right:0;bottom:0;
         width:min(88vw,390px);display:block;padding:var(--space-6);
         overflow-y:auto;overscroll-behavior:contain;
-        background:#fff;box-shadow:-20px 20px 50px rgba(36,24,16,.14);
+        background:rgba(255,255,255,.9);backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%);
+        box-shadow:-20px 20px 50px rgba(36,24,16,.14);
         transform:translateX(105%);visibility:hidden;transition:transform .28s,visibility .28s;
       }
       .mobile-panel.open{transform:none;visibility:visible}
@@ -1383,8 +1399,37 @@
         }
       });
 
+      const navTargets = [
+        {id: 'home', el: document.querySelector('.desktop-nav > a[href="#home"]')},
+        {id: 'applications', el: document.querySelector('.desktop-nav > a[href="#applications"]')},
+        {id: 'products', el: dropdownButton},
+        {id: 'about', el: document.querySelector('.desktop-nav > a[href="#about"]')},
+        {id: 'technology', el: document.querySelector('.desktop-nav > a[href="#technology"]')},
+        {id: 'warranty', el: document.querySelector('.desktop-nav > a[href="#warranty"]')},
+        {id: 'contact', el: document.querySelector('.desktop-nav > a[href="#contact"]')}
+      ].map(item => ({...item, section: document.getElementById(item.id)})).filter(item => item.el && item.section);
+      const setActiveNav = (activeEl) => {
+        navTargets.forEach(item => item.el.classList.toggle('active', item.el === activeEl));
+      };
+      navTargets.forEach(item => {
+        if (item.el !== dropdownButton) item.el.addEventListener('click', () => setActiveNav(item.el));
+      });
+      dropdown.querySelectorAll('.dropdown-menu a').forEach(link => {
+        link.addEventListener('click', () => {
+          setActiveNav(dropdownButton);
+          dropdown.classList.remove('open');
+          dropdownButton.setAttribute('aria-expanded', 'false');
+        });
+      });
+
       const onScroll = () => {
         header.classList.toggle('scrolled', scrollY > 16);
+        const scrollMark = scrollY + header.offsetHeight + 120;
+        let current = navTargets[0];
+        for (const item of navTargets) {
+          if (item.section.offsetTop <= scrollMark) current = item;
+        }
+        if (current) setActiveNav(current.el);
       };
       addEventListener('scroll', onScroll, {passive:true}); onScroll();
       document.getElementById('year').textContent = new Date().getFullYear();
