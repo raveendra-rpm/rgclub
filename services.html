@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project &amp; Product Services | RG CLUB Plywood</title>
+  <meta name="description" content="Prepare an enquiry for contractor support, product guidance, digital consultation and RG CLUB plywood availability.">
+  <meta name="theme-color" content="#751f0e">
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/images/design-materials.jpg" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html#home" aria-label="RG CLUB Plywood home">
+        <span class="brand-copy"><strong>RG CLUB</strong><small>Plywood</small></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="index.html#home">Home</a>
+        <div class="nav-dropdown">
+          <button class="dropdown-toggle" type="button" aria-expanded="false" aria-controls="aboutMenu">About Us <span class="chevron" aria-hidden="true"></span></button>
+          <div class="dropdown-menu" id="aboutMenu">
+            <a href="index.html#about"><span>About RG CLUB</span><small>Quality, technology and dependable performance</small></a>
+            <a href="inspiration.html"><span>Inspiration</span><small>Ideas for refined, long-lasting interiors</small></a>
+          </div>
+        </div>
+        <a href="index.html#products">Products</a>
+        <a href="index.html#technology">Technology</a>
+        <a class="active" href="services.html" aria-current="page">Services</a>
+        <a href="index.html#warranty">Warranty</a>
+        <a href="index.html#contact">Contact Us</a>
+      </nav>
+      <a class="btn header-cta" href="#serviceForm">Enquire Now <span class="arrow">→</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mobilePanel"><span></span></button>
+    </div>
+  </header>
+
+  <aside class="mobile-panel" id="mobilePanel" aria-label="Mobile navigation">
+    <nav>
+      <a href="index.html#home">Home</a>
+      <div class="mobile-dropdown">
+        <button class="mobile-dropdown-toggle" type="button" aria-expanded="false" aria-controls="mobileAboutMenu">About Us <span class="chevron" aria-hidden="true"></span></button>
+        <div class="mobile-products" id="mobileAboutMenu" hidden>
+          <a href="index.html#about">About RG CLUB</a>
+          <a href="inspiration.html">Inspiration</a>
+        </div>
+      </div>
+      <a href="index.html#products">Products</a>
+      <a href="index.html#technology">Technology</a>
+      <a class="active" href="services.html" aria-current="page">Services</a>
+      <a href="index.html#warranty">Warranty</a>
+      <a href="index.html#contact">Contact Us</a>
+      <a class="btn" href="#serviceForm">Enquire Now</a>
+    </nav>
+  </aside>
+
+  <main id="main">
+    <section class="page-hero services-hero" aria-labelledby="servicesTitle">
+      <div class="container">
+        <div class="page-hero-content reveal">
+          <p class="eyebrow">RG CLUB Project Support</p>
+          <h1 id="servicesTitle">Services</h1>
+          <p>Get help planning your interiors, from choosing the right plywood to preparing for a contractor or product consultation.</p>
+          <a class="btn" href="#service-options">Explore Services <span class="arrow" aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </section>
+
+    <div class="page-topline">
+      <div class="container"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">›</span><span aria-current="page">Services</span></nav></div>
+    </div>
+
+    <section class="section" id="service-options" aria-labelledby="serviceChoiceTitle" tabindex="-1">
+      <div class="container">
+        <h2 id="serviceChoiceTitle" class="skip-link">Choose a service</h2>
+        <div class="service-tabs" role="tablist" aria-label="Choose a service">
+          <button class="service-tab" type="button" role="tab" aria-selected="true" data-service="contractor">Need a Contractor?</button>
+          <button class="service-tab" type="button" role="tab" aria-selected="false" data-service="expert">Talk to an Expert</button>
+          <button class="service-tab" type="button" role="tab" aria-selected="false" data-service="digital">At Home / Digital Consultation</button>
+        </div>
+        <div class="service-panel reveal" role="tabpanel">
+          <p id="serviceDescription">Plan furniture and interior work with clearer material conversations. Share your project basics so the right questions can be prepared before you speak with a contractor.</p>
+          <h2 id="serviceFormTitle">Need a Contractor?</h2>
+          <p class="eyebrow">Provide your contact information and project details</p>
+        </div>
+
+        <div class="service-form-wrap reveal">
+          <form class="service-form" id="serviceForm" novalidate>
+            <input id="servicePurpose" name="servicePurpose" type="hidden" value="Contractor Support">
+            <div class="form-field form-field--full">
+              <label for="serviceName">Your Name <span aria-hidden="true">*</span></label>
+              <input id="serviceName" name="name" autocomplete="name" required>
+              <small class="error-message"></small>
+            </div>
+            <div class="form-field">
+              <label for="servicePhone">Phone Number <span aria-hidden="true">*</span></label>
+              <input id="servicePhone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" pattern="[0-9]{10}" required>
+              <small class="error-message"></small>
+            </div>
+            <div class="form-field">
+              <label for="serviceEmail">Email Address</label>
+              <input id="serviceEmail" name="email" type="email" autocomplete="email">
+              <small class="error-message"></small>
+            </div>
+            <div class="form-field">
+              <label for="serviceState">State <span aria-hidden="true">*</span></label>
+              <input id="serviceState" name="state" autocomplete="address-level1" required>
+              <small class="error-message"></small>
+            </div>
+            <div class="form-field">
+              <label for="serviceCity">City <span aria-hidden="true">*</span></label>
+              <input id="serviceCity" name="city" autocomplete="address-level2" required>
+              <small class="error-message"></small>
+            </div>
+            <div class="form-field">
+              <label for="servicePincode">Pincode</label>
+              <input id="servicePincode" name="pincode" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{6}">
+              <small class="error-message"></small>
+            </div>
+            <div class="form-field">
+              <label for="serviceProjectType">Project Type</label>
+              <select id="serviceProjectType" name="projectType"><option value="">Select project type</option><option>Home Interior</option><option>Furniture</option><option>Office / Commercial Interior</option><option>Material Inquiry</option><option>Other</option></select>
+              <small class="error-message"></small>
+            </div>
+            <div class="form-field form-field--full">
+              <label for="serviceDetails">Project Details</label>
+              <textarea id="serviceDetails" name="details" rows="3" placeholder="Tell us what you are planning"></textarea>
+              <small class="error-message"></small>
+            </div>
+            <div class="form-field form-field--full">
+              <label class="consent" for="serviceConsent"><input id="serviceConsent" name="consent" type="checkbox" required><span>I agree to be contacted about this enquiry. <span aria-hidden="true">*</span></span></label>
+              <small class="error-message"></small>
+            </div>
+            <div class="form-actions">
+              <button class="btn" type="submit">Review Inquiry <span class="arrow">→</span></button>
+              <p class="form-note">This form checks your details only. Online submission and appointment scheduling are not yet connected.</p>
+            </div>
+            <p class="form-status form-field--full" id="serviceFormStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--cream" aria-labelledby="supportTitle">
+      <div class="container">
+        <div class="section-intro reveal"><p class="eyebrow">How We Can Help</p><h2 id="supportTitle">Practical support for your project</h2><p>Start with the service most relevant to your next decision. Final recommendations, local coverage and product availability require direct confirmation.</p></div>
+        <div class="support-grid">
+          <article class="support-card reveal"><img loading="lazy" src="assets/images/contractor-support.jpg" width="900" height="675" alt="Contractor reviewing interior measurements"><div><h3>Contractor Support</h3><p>Prepare project details for a contractor conversation.</p></div></article>
+          <article class="support-card reveal"><img loading="lazy" src="assets/images/architect-support.jpg" width="900" height="675" alt="Architect working with interior drawings"><div><h3>Architect &amp; Designer Inquiry</h3><p>Discuss intended applications and specification questions.</p></div></article>
+          <article class="support-card reveal"><img loading="lazy" src="assets/images/dealer-availability.jpg" width="900" height="675" alt="Plywood sheets arranged for product selection"><div><h3>Product Availability</h3><p>Ask about confirmed products and current catalogue availability.</p></div></article>
+          <article class="support-card reveal"><img loading="lazy" src="assets/images/design-materials.jpg" width="900" height="675" alt="Interior materials and design samples"><div><h3>Material Guidance</h3><p>Compare intended use, finishing and fabrication needs.</p></div></article>
+          <article class="support-card reveal"><img loading="lazy" src="assets/images/online-inquiry.jpg" width="900" height="675" alt="Professional preparing an online project inquiry"><div><h3>Digital Consultation</h3><p>Request a convenient conversation, subject to confirmation.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="serviceSeoTitle">
+      <div class="container"><div class="section-intro reveal"><p class="eyebrow">Interior Support</p><h2 id="serviceSeoTitle">Guidance that helps ideas take shape</h2><p>A successful interior begins with clear requirements: where the plywood will be used, the level of moisture exposure, the furniture form, the chosen finish and the way hardware will be fitted. RG CLUB service enquiries are designed to organize those questions before product selection or fabrication begins.</p></div></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><a class="brand" href="index.html#home"><span class="brand-copy"><strong>RG CLUB</strong><small>Plywood</small></span></a><p class="footer-intro">Plywood solutions created around dependable strength, consistent quality and long-term interior performance.</p></div>
+        <div><h3>Explore</h3><ul class="footer-links"><li><a href="index.html#about">About Us</a></li><li><a href="inspiration.html">Inspiration</a></li><li><a href="services.html">Services</a></li><li><a href="index.html#technology">Technology</a></li></ul></div>
+        <div><h3>Products</h3><ul class="footer-links"><li><a href="index.html#products">710 Aqua Marine Grade</a></li><li><a href="index.html#products">Blockboard*</a></li><li><a href="index.html#products">Flush Doors*</a></li></ul></div>
+        <div><h3>Support</h3><ul class="footer-links"><li><a href="#serviceForm">Service Inquiry</a></li><li><a href="index.html#warranty">Warranty</a></li><li><a href="index.html#faq">FAQs</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>© <span id="year"></span> RG CLUB Plywood. All rights reserved.</p><p>Privacy Policy · Terms &amp; Conditions — client documents pending</p></div>
+    </div>
+  </footer>
+
+  <script src="pages.js"></script>
+</body>
+</html>
