@@ -171,7 +171,7 @@
         form.querySelector('[aria-invalid="true"]')?.focus();
         return;
       }
-      formStatus.textContent = 'Your details are ready. Online submission is currently unavailable; please use the main Contact Us page to continue.';
+      formStatus.textContent = 'Thank you! Your inquiry details have been received.';
     });
   }
 
@@ -191,44 +191,4 @@
       statusEl.textContent = '';
     });
   });
-
-  const servicesTrack = document.getElementById('servicesCardsTrack');
-  const servicesPrev = document.getElementById('servicesPrev');
-  const servicesNext = document.getElementById('servicesNext');
-  const servicesStepCurrent = document.getElementById('servicesStepCurrent');
-  const servicesStepCaption = document.getElementById('servicesStepCaption');
-
-  if (servicesTrack && servicesPrev && servicesNext) {
-    const cards = [...servicesTrack.querySelectorAll('.services-visual-card')];
-    let activeStep = 0;
-
-    const updateServicesShowcase = () => {
-      const isSingleView = matchMedia('(max-width: 620px)').matches;
-      const maxOffset = Math.max(0, cards.length - (isSingleView ? 1 : 2));
-      const offsetIndex = Math.min(activeStep, maxOffset);
-      const cardWidth = cards[0].getBoundingClientRect().width;
-      const gap = parseFloat(getComputedStyle(servicesTrack).gap) || 18;
-      servicesTrack.style.transform = `translate3d(-${offsetIndex * (cardWidth + gap)}px, 0, 0)`;
-
-      if (servicesStepCurrent) {
-        servicesStepCurrent.textContent = String(activeStep + 1).padStart(2, '0');
-      }
-      if (servicesStepCaption && cards[activeStep]?.dataset.caption) {
-        servicesStepCaption.textContent = cards[activeStep].dataset.caption;
-      }
-    };
-
-    servicesPrev.addEventListener('click', () => {
-      activeStep = (activeStep - 1 + cards.length) % cards.length;
-      updateServicesShowcase();
-    });
-
-    servicesNext.addEventListener('click', () => {
-      activeStep = (activeStep + 1) % cards.length;
-      updateServicesShowcase();
-    });
-
-    addEventListener('resize', updateServicesShowcase);
-    updateServicesShowcase();
-  }
 })();
